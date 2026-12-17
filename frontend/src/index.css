@@ -1,0 +1,30 @@
+
+:root {
+  font-family: Inter, system-ui, sans-serif;
+  color: #e8eefb;
+  background: #080d18;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  width: 100%;
+  min-height: 100%;
+  margin: 0;
+}
+
+body {
+  min-width: 360px;
+}
+
+button,
+input,
+textarea {
+  font: inherit;
+}

@@ -1,0 +1,12 @@
+
+fastapi
+uvicorn[standard]
+python-dotenv
+groq
+hindsight-client
+pydantic
+python-multipart
+streamlit
+httpx
+numpy
+pandas
